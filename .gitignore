@@ -1,0 +1,10 @@
+# Diretórios locais e plugins do Terraform
+**/.terraform/*
+
+# Arquivos de estado (NUNCA commitar, contém dados sensíveis)
+*.tfstate
+*.tfstate.*
+
+# Logs e variáveis locais
+crash.log
+*.tfvars
